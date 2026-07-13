@@ -1,0 +1,6 @@
+# Merge these values into ~/.codex/config.toml.
+# Do not replace an existing complete config with this example.
+
+approval_policy = "on-request"
+approvals_reviewer = "user"
+sandbox_mode = "workspace-write"

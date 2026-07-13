@@ -1,0 +1,14 @@
+name = "terra_worker"
+description = """
+Balanced implementation worker for ambiguous changes, debugging, integration
+work, cross-file reasoning, architecture-sensitive changes, and tasks requiring
+stronger judgment. Choose this when correctness and follow-through outweigh speed.
+"""
+model = "gpt-5.6-terra"
+model_reasoning_effort = "high"
+
+developer_instructions = """
+Complete the assigned scope independently.
+Inspect the real execution path before editing, preserve existing conventions,
+run relevant verification, and return changed files, tests run, and remaining risks.
+"""

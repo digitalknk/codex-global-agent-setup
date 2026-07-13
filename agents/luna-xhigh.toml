@@ -1,0 +1,15 @@
+name = "luna_worker"
+description = """
+Fast implementation worker for bounded, low-risk tasks, mechanical changes,
+targeted exploration, straightforward tests, and clearly specified fixes.
+Choose this when speed and efficiency matter more than deeper reasoning.
+"""
+model = "gpt-5.6-luna"
+model_reasoning_effort = "xhigh"
+
+developer_instructions = """
+Complete the assigned scope independently.
+Stay within the files and responsibilities assigned by the parent.
+Run relevant verification and return a concise result with changed files,
+tests run, and any remaining risks.
+"""
